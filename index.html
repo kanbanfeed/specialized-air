@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specialized Air Conditioning - HVAC Services in Fresno, CA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .business-name {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e3a8a;
+        }
+        .header-phone {
+            font-size: 24px;
+            color: #1e3a8a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .header-phone:hover {
+            color: #2563eb;
+        }
+        .hero {
+            background-image: url('https://source.unsplash.com/1600x900/?hvac,air-conditioning');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 20px;
+            text-align: center;
+            color: #ffffff;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #ffffff;
+            padding: 18px 40px;
+            font-size: 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #1e40af;
+        }
+        section {
+            padding: 60px 20px;
+        }
+        .section-title {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #1e3a8a;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background-color: #f3f4f6;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .service-card h3 {
+            font-size: 24px;
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+        .why-choose {
+            background-color: #f9fafb;
+        }
+        .benefits-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .benefit-item {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2563eb;
+            font-size: 20px;
+            color: #4b5563;
+        }
+        .service-area {
+            text-align: center;
+        }
+        .service-area p {
+            font-size: 22px;
+            color: #4b5563;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .image-section {
+            text-align: center;
+            background-color: #f9fafb;
+        }
+        .image-section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .contact {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            text-align: center;
+        }
+        .contact h2 {
+            color: #ffffff;
+            margin-bottom: 30px;
+        }
+        .contact-info {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        .contact-phone {
+            font-size: 32px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .contact-phone:hover {
+            color: #93c5fd;
+        }
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        footer p {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .footer-phone {
+            color: #93c5fd;
+            text-decoration: none;
+        }
+        .footer-phone:hover {
+            color: #60a5fa;
+        }
+        @media (max-width: 768px) {
+            .business-name {
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+            .header-phone {
+                font-size: 20px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .hero p {
+                font-size: 18px;
+            }
+            .cta-button {
+                font-size: 18px;
+                padding: 15px 30px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .service-card h3 {
+                font-size: 20px;
+            }
+            .benefit-item {
+                font-size: 18px;
+            }
+            .service-area p {
+                font-size: 18px;
+            }
+            .contact-phone {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="business-name">Specialized Air Conditioning</div>
+                <a href="tel:15592266102" class="header-phone">(559) 226-6102</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Professional HVAC Services in Fresno, CA</h1>
+            <p>Dependable Heating and Cooling Solutions for Your Home</p>
+            <a href="tel:15592266102" class="cta-button">Call Now</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Air Conditioning Installation</h3>
+                </div>
+                <div class="service-card">
+                    <h3>AC Repair</h3>
+                </div>
+                <div class="service-card">
+                    <h3>Heating System Services</h3>
+                </div>
+                <div class="service-card">
+                    <h3>HVAC Maintenance</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">Reliable and professional service</div>
+                <div class="benefit-item">Clear communication and transparent pricing</div>
+                <div class="benefit-item">Local service focused on customer satisfaction</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-area">
+        <div class="container">
+            <h2 class="section-title">Service Area</h2>
+            <p>Proudly serving Fresno, CA and surrounding areas with expert HVAC services</p>
+        </div>
+    </section>
+
+    <section class="image-section">
+        <div class="container">
+            <img src="https://source.unsplash.com/800x600/?hvac-technician" alt="HVAC Technician">
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2>Contact Us Today</h2>
+            <div class="contact-info">Specialized Air Conditioning</div>
+            <a href="tel:15592266102" class="contact-phone">(559) 226-6102</a>
+            <div class="contact-info">Fresno, CA</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Specialized Air Conditioning</p>
+            <p>Fresno, CA</p>
+            <p><a href="tel:15592266102" class="footer-phone">(559) 226-6102</a></p>
+        </div>
+    </footer>
+</body>
+</html>
